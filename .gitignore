@@ -1,0 +1,9 @@
+# Obsidian plugin runtime data (分享版不含，但防御性排除)
+state/
+data.json
+*.log
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.obsidian/

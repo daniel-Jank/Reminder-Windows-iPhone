@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-reminder-task-bridge",
+  "name": "Obsidian-->Windows&iPhone",
+  "version": "1.0.2",
+  "minAppVersion": "1.4.0",
+  "description": "把 Obsidian Reminder 的提醒注册为 Windows 一次性计划任务，由系统到点弹 Windows 通知并推送 Bark 到 iPhone。无常驻进程、无定时轮询、无全量循环扫描。仅 Windows 桌面端运行。",
+  "author": "SenLuo",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,56 @@
+/* Reminder -> Windows Task Scheduler Bridge : settings UI */
+
+.reminder-task-bridge-status {
+  cursor: pointer;
+  user-select: none;
+}
+.reminder-task-bridge-status:hover {
+  color: var(--text-accent);
+}
+
+.reminder-task-bridge-settings .rtb-intro,
+.reminder-task-bridge-settings .rtb-note,
+.reminder-task-bridge-settings .rtb-warn,
+.reminder-task-bridge-settings .rtb-foot,
+.reminder-task-bridge-settings .rtb-diag {
+  border-left: 3px solid var(--interactive-accent);
+  background: var(--background-secondary);
+  border-radius: 0 6px 6px 0;
+  padding: 8px 14px;
+  margin: 10px 0 16px 0;
+}
+
+.reminder-task-bridge-settings .rtb-warn {
+  border-left-color: var(--text-warning, #d98b2b);
+}
+
+.reminder-task-bridge-settings .rtb-intro p,
+.reminder-task-bridge-settings .rtb-note p,
+.reminder-task-bridge-settings .rtb-warn p,
+.reminder-task-bridge-settings .rtb-foot p,
+.reminder-task-bridge-settings .rtb-diag p {
+  margin: 4px 0;
+  line-height: 1.6;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.reminder-task-bridge-settings .rtb-diag {
+  border-left-color: var(--text-success, #3b6d11);
+  margin-bottom: 18px;
+}
+
+.reminder-task-bridge-settings .rtb-blocked {
+  border-left-color: var(--text-error, #a32d2d);
+  background: var(--background-modifier-error, var(--background-secondary));
+}
+
+.reminder-task-bridge-settings .rtb-blocked p {
+  color: var(--text-error, #a32d2d);
+}
+
+.reminder-task-bridge-settings h3 {
+  margin-top: 26px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
