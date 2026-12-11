@@ -98,30 +98,6 @@ powershell -File notify.ps1  →  Windows 原生 Toast + Bark 推送到手机 �
 
 ---
 
-## 三、验证
-
-**看任务**：`Win + R` → 输入 `taskschd.msc` → 任务计划程序库，找 `ObsRem_` 开头的任务。点开「触发器」能看到精确的一次性时间，「操作」里是 `notify.ps1 -Payload ...`。
-
-**跑自检**（普通 PowerShell，无需管理员）：
-
-```powershell
-cd "<仓库>/.obsidian/plugins/obsidian-reminder-bridge/windows"
-powershell -ExecutionPolicy Bypass -File .\self-test.ps1
-powershell -ExecutionPolicy Bypass -File .\self-test.ps1 -ShowTest   # 额外弹一条真实通知
-```
-
-自检会检查：PowerShell 版本、ScheduledTasks 模块、WinRT Toast API、无管理员注册/删除一次性任务、`notify.ps1` 干跑、以及插件生成的 `state/*.json`。
-
-**做一条 2 分钟后的提醒**，例如在笔记里写：
-
-```markdown
-- [ ] 测试系统通知 (@2026-11-29 15:30)
-```
-
-保存后状态栏数字 +1；到点即使关掉 Obsidian 也会弹 Windows 通知。
-
----
-
 ## 四、设置说明
 
 | 设置                   | 说明                                                                                                                             |
